@@ -1,0 +1,2 @@
+,win_rate,standard_error,mode,avg_length,n_wins,n_wins_base,n_draws,n_total,discrete_win_rate,length_controlled_winrate,lc_standard_error
+llama2-lora,23.756218905472636,1.5018726185065883,community,3439,191,613,0,804,23.756218905472636,21.18625566792884,0.04790667407671858
